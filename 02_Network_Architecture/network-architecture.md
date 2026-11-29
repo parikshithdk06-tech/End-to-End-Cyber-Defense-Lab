@@ -3,7 +3,7 @@
 
 This diagram represents the three virtual machines configured in our Semester III cybersecurity lab using Oracle VirtualBox. They communicate through a private host-only network for controlled security testing and monitoring.
 
-![Cybersecurity Lab Network Architecture](cybersecurity_lab_network_architecture.png)
+![Cybersecurity Lab Network Architecture](cybersecurity_lab_network_architecture_clean.png)
 
 ## Network Configuration
 
