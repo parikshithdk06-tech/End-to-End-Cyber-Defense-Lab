@@ -120,6 +120,10 @@ We will continue adding the reports and evidence as the project progresses.
 
 ## 10. Current Project Status
 
-The basic virtual lab has been set up, and network connectivity, reconnaissance, traffic analysis and SSH log monitoring have been tested successfully.
+The major Semester III activities have been completed and tested successfully.
 
-We are currently working on completing the remaining Semester III documentation and organizing the project files. Further security testing and implementation will be taken up in the upcoming semesters.
+The virtual lab with Kali Linux, Ubuntu Defender, and Ubuntu Target machines has been configured. Network connectivity, reconnaissance, traffic analysis, STRIDE threat modeling, risk assessment, and basic SSH login monitoring have been carried out.
+
+Project documentation, security control validation, evidence screenshots, and the four-semester roadmap have been organized in this repository.
+
+The next step is to present and demonstrate the completed Semester III work. Advanced vulnerability assessment, SOC monitoring, incident response, remediation, and system hardening are planned for the upcoming semesters.
