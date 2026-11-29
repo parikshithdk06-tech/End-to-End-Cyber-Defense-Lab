@@ -75,7 +75,7 @@ Semester III focuses on establishing the lab infrastructure and completing the i
 
 Semester III infrastructure and major technical activities have been implemented and tested.
 
-Documentation, evidence organization, and final presentation preparation are being completed.
+Documentation and evidence collection have been completed and organized in the project repository. The remaining work is final presentation preparation, practical demonstration rehearsal, and viva preparation.
 
 ## 6. Future Work
 
