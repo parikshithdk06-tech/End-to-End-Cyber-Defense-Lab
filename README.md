@@ -116,7 +116,7 @@ These include:
 - Screenshots and practical evidence
 - Four-semester project roadmap
 
-We will continue adding the reports and evidence as the project progresses.
+The main Semester III reports, technical documentation, and practical evidence have been added to the repository. Further documentation will be added as the project moves into the upcoming semesters.
 
 ## 10. Current Project Status
 
