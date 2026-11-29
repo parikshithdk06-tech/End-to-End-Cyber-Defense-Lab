@@ -51,10 +51,13 @@
 - [x] Create GitHub repository.
 - [x] Organize project folders.
 - [x] Prepare four-semester project roadmap.
-- [ ] Complete problem definition document.
-- [ ] Upload practical evidence screenshots.
-- [ ] Complete evidence index.
-- [ ] Verify all documentation and links.
+- [x] Complete problem definition document.
+- [x] Upload practical evidence screenshots.
+- [x] Complete evidence index.
+- [x] Prepare Semester III progress report.
+- [x] Prepare rules of engagement.
+- [x] Document CIA security objectives.
+- [x] Verify project documentation.
 
 ## 8. Final Presentation Preparation
 
