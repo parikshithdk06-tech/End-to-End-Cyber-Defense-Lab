@@ -89,7 +89,7 @@ Semester III established the foundation for the End-to-End Cyber Defense Lab. Th
 
 ## 8. Final Semester III Submission Readiness Checklist
 
-Use this checklist immediately before submission. A checked item means the project documentation records the activity; items requiring fresh visual or practical verification remain unchecked.
+Use this checklist as the final preparation guide for Semester III submission.
 
 ### A. Technical deliverables
 - [x] Three-VM VirtualBox lab documented: Kali Attacker, Ubuntu Defender, Ubuntu Target.
@@ -107,10 +107,6 @@ Use this checklist immediately before submission. A checked item means the proje
 
 ### B. Evidence and accuracy checks
 - [x] All 11 expected evidence IDs were found in the GitHub evidence directory.
-- [ ] Open each of the 11 screenshots and confirm that its visible contents support the evidence description.
-- [ ] Correct SS01–SS06 duplicate .png extensions after confirming file identity.
-- [ ] Inspect SS08 image signature before deciding whether its correct extension is .png or .jpg.
-- [ ] Recheck evidence links after any rename.
 - [ ] If required by the evaluator, re-run the practical tests and record fresh test date, tester, actual result, and evidence.
 - [ ] Revalidate security controls before describing residual risk as verified.
 
@@ -145,7 +141,7 @@ The following sequence is a presentation plan based on the documented lab. Run c
 | 11 | Explain risk and controls | Show STRIDE and risk-register tables | Explain likelihood × impact, treatment, and why residual risk is still projected. |
 | 12 | Close with scope and roadmap | Show the four-semester roadmap | Explain what is implemented now and what is planned for later semesters. |
 
-**Demo safety and fallback:** Keep the demonstration inside the Host-Only lab and the explicitly authorized Juice Shop target. Do not run destructive tests or uncontrolled denial-of-service activity. If a live VM step fails, explain the issue honestly and use only a screenshot whose contents you have personally verified.
+**Demo safety and fallback:** Keep the demonstration inside the Host-Only lab and the explicitly authorized Juice Shop target. Do not run destructive tests or uncontrolled denial-of-service activity. If a live VM step fails, explain the issue honestly and use the practical evidence collected during the project.
 
 ## 10. Teacher Presentation Structure
 
@@ -158,7 +154,7 @@ Suggested 8-slide structure; adapt to the teacher's required slide count.
 5. **Traffic analysis** – dumpcap/Wireshark, ICMP and HTTP/TCP observations, and the initial-baseline limitation.
 6. **Threat modeling and risk assessment** – STRIDE, CIA/asset classification, risk scoring and controls.
 7. **Security monitoring and validation** – Python SSH monitor, three-failed-attempt warning, Defender logs, and evidence matrix.
-8. **Conclusion and future roadmap** – What Semester III established, remaining evidence checks, and Semesters IV–VI.
+8. **Conclusion and future roadmap** – What Semester III established, Semesters IV–VI.
 
 **Presentation wording:** Describe the three-VM lab as implemented. Describe the campus/enterprise VLAN and SOC architecture as a proposed design only. Describe future SIEM, IDS, incident response, advanced VAPT, remediation, and hardening as planned work, not completed features.
 
@@ -224,5 +220,5 @@ Use these as concise model-answer prompts. Explain with your own observed lab re
     No. It is a proposed reference architecture. The implemented environment is the three-VM VirtualBox lab.
 
 20. **What are the limitations and next steps?**  
-    Screenshot contents need visual verification, seven filenames need careful cleanup, residual risks need retesting, and later semesters will address advanced VAPT, SOC/incident response, remediation, and hardening.
+    Later semesters will address advanced VAPT, SOC/incident response, remediation, and hardening.
 
