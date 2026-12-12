@@ -120,10 +120,8 @@ The main Semester III reports, technical documentation, and practical evidence h
 
 ## 10. Current Project Status
 
-The major Semester III activities have been completed and tested successfully.
+The core Semester III lab activities are documented as completed in the project records. These include the three-VM VirtualBox environment, network connectivity checks, Nmap reconnaissance, traffic analysis, STRIDE threat modeling, risk assessment, and basic SSH login monitoring.
 
-The virtual lab with Kali Linux, Ubuntu Defender, and Ubuntu Target machines has been configured. Network connectivity, reconnaissance, traffic analysis, STRIDE threat modeling, risk assessment, and basic SSH login monitoring have been carried out.
+The repository contains the technical documentation, validation matrix, evidence index, and four-semester roadmap. The validation matrix reflects outcomes reported in the project records; it is not an independent re-execution of every test. The 11 screenshot files are present in the evidence directory, but seven filenames have extension inconsistencies and the screenshot contents still require visual inspection. The proposed campus/enterprise architecture is a design illustration and is not deployed infrastructure. Residual risk ratings are projected assessments, not retest-confirmed results.
 
-Project documentation, security control validation, evidence screenshots, and the four-semester roadmap have been organized in this repository.
-
-The next step is to present and demonstrate the completed Semester III work. Advanced vulnerability assessment, SOC monitoring, incident response, remediation, and system hardening are planned for the upcoming semesters.
+Remaining readiness work includes visual evidence inspection, correcting evidence filenames after confirming file formats, rehearsing the practical demonstration, and completing the presentation and viva preparation. Advanced vulnerability assessment, centralized SOC monitoring, incident response, remediation, and system hardening remain planned for later semesters.
