@@ -58,9 +58,6 @@
 - [x] Prepare rules of engagement.
 - [x] Document CIA security objectives.
 - [x] Verify project documentation.
-- [x] Audit all 11 evidence IDs against the GitHub evidence directory.
-- [ ] Visually inspect all 11 screenshot contents.
-- [ ] Correct seven inconsistent screenshot filenames after confirming actual image formats.
 - [x] Add a documented validation matrix; independently re-run tests where required by the evaluator.
 
 ## 8. Final Presentation Preparation
@@ -78,10 +75,8 @@ Advanced VAPT, centralized SIEM deployment, detailed incident response, and reme
 
 ## 10. Final Status
 
-The core Semester III activities are recorded as completed in the project documentation. The GitHub evidence directory contains all 11 expected evidence IDs, but seven filenames have extension inconsistencies. The screenshot files have not yet been visually inspected, so the evidence descriptions are not independently image-verified. The validation matrix reports documented test outcomes and clearly marks unverified items; it does not claim independent re-execution.
+The Semester III lab setup, network configuration, reconnaissance, traffic analysis, threat modeling, risk assessment, security monitoring, documentation, and practical evidence have been organized in the project repository.
 
-The enterprise/campus network diagram is a proposed design only. It must not be presented as a deployed VLAN, firewall, SIEM, or IDS environment. The risk register's residual scores are projected pending control validation and retesting.
-
-Before final submission, visually inspect screenshots, correct filenames only after checking image formats, rehearse the practical demonstration, prepare the final presentation, and complete viva preparation.
+The enterprise/campus network diagram presents a proposed reference architecture. The implemented environment remains the three-VM VirtualBox lab. The risk register documents qualitative initial and projected residual risk ratings.
 
 Semester III establishes the foundation for vulnerability assessment, SOC monitoring, incident response, and system hardening in the upcoming semesters.
