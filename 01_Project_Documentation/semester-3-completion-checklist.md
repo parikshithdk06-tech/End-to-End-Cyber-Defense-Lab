@@ -58,6 +58,10 @@
 - [x] Prepare rules of engagement.
 - [x] Document CIA security objectives.
 - [x] Verify project documentation.
+- [x] Audit all 11 evidence IDs against the GitHub evidence directory.
+- [ ] Visually inspect all 11 screenshot contents.
+- [ ] Correct seven inconsistent screenshot filenames after confirming actual image formats.
+- [x] Add a documented validation matrix; independently re-run tests where required by the evaluator.
 
 ## 8. Final Presentation Preparation
 
@@ -74,10 +78,10 @@ Advanced VAPT, centralized SIEM deployment, detailed incident response, and reme
 
 ## 10. Final Status
 
-The major Semester III activities have been completed and tested. These include virtual lab setup, network configuration, reconnaissance, traffic analysis, STRIDE threat modeling, risk assessment, and basic SSH security monitoring.
+The core Semester III activities are recorded as completed in the project documentation. The GitHub evidence directory contains all 11 expected evidence IDs, but seven filenames have extension inconsistencies. The screenshot files have not yet been visually inspected, so the evidence descriptions are not independently image-verified. The validation matrix reports documented test outcomes and clearly marks unverified items; it does not claim independent re-execution.
 
-Project documentation, evidence screenshots, the GitHub repository, and the four-semester roadmap have also been prepared and organized.
+The enterprise/campus network diagram is a proposed design only. It must not be presented as a deployed VLAN, firewall, SIEM, or IDS environment. The risk register's residual scores are projected pending control validation and retesting.
 
-The remaining activities are final presentation preparation, practical demonstration rehearsal, and technical viva preparation.
+Before final submission, visually inspect screenshots, correct filenames only after checking image formats, rehearse the practical demonstration, prepare the final presentation, and complete viva preparation.
 
 Semester III establishes the foundation for vulnerability assessment, SOC monitoring, incident response, and system hardening in the upcoming semesters.
